@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/37043887/README.md)
+[README.md](https://github.com/user-attachments/files/37043997/README.md)
 # 관전석 for zeta
 
 서로 다른 제타 작품의 캐릭터 2~4명을 한 장면에서 만나게 하고, **작가처럼 한 줄을 써서** 장면을 바꾸며 관전하는 크롬 익스텐션입니다.
