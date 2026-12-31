@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "관전석 for zeta (비공식)",
+  "short_name": "관전석",
+  "version": "0.1.0",
+  "description": "서로 다른 제타 캐릭터들을 한 장면에서 만나게 하고, 작가처럼 한 줄을 써서 장면을 바꾸며 관전합니다.",
+  "minimum_chrome_version": "116",
+  "permissions": ["storage", "sidePanel", "scripting"],
+  "host_permissions": ["https://api.openai.com/*", "https://zeta-ai.io/*", "https://frame.pingpong.ai/*"],
+  "background": { "service_worker": "src/background.js" },
+  "action": { "default_title": "관전석 열기" },
+  "side_panel": { "default_path": "src/panel/panel.html" },
+  "content_scripts": [
+    {
+      "matches": ["https://zeta-ai.io/*"],
+      "js": ["src/page/read-plot.js", "src/page/save-character.js", "src/page/add-button.js", "src/page/card-button.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+}
